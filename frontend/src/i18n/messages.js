@@ -51,82 +51,18 @@ export const messages = {
     landingLayout: {
       kicker: "Resto Menu",
       title: "Restaurant SaaS",
-      footerTitle: "Resto Menu SaaS",
-      footerDescription: "Modern online menus and order management for restaurants. One platform, complete control.",
-      blog: "Blog",
+      footerTitle: "Resto Menu SaaS"
     },
     home: {
       leadSuccess: "Your request was received. We will contact you shortly.",
       dismiss: "Dismiss",
       heroBadge: "Restaurant SaaS platform",
       heroLive: "Live",
-      heroTitle: "Give your restaurant a professional online menu — live in one day.",
-      heroSubtitle: "Stop losing orders to delivery apps or paying high commissions. Get a QR menu and direct WhatsApp ordering system built specifically for restaurant owners.",
-      getMyMenu: "Get your menu now",
+      heroTitle: "Build and sell premium restaurant menus with one strong SaaS core.",
+      heroSubtitle: "One product, three user interfaces: conversion landing, owner workspace, and customer menu. Launch with Basic now, then scale to Growth and Pro.",
+      getMyMenu: "Get my menu",
       viewLiveDemo: "View live demo",
       openWorkspace: "Open owner workspace",
-      painCards: {
-        printing: {
-          title: "Stop reprinting menus",
-          text: "Update your prices and dishes instantly without paying a graphic designer or print shop every time."
-        },
-        commissions: {
-          title: "Zero commissions",
-          text: "Delivery apps take up to 30%. With your own direct ordering menu, you keep 100% of your revenue."
-        },
-        onlinePresence: {
-          title: "Own your customers",
-          text: "Build your own database of loyal customers instead of renting them from aggressive third-party platforms."
-        }
-      },
-      howItWorks: {
-        title: "How it works",
-        subtitle: "Launch your menu in three simple steps",
-        step1: {
-          title: "Quick setup",
-          text: "Add your logo, colors, and menu items using our simple restaurant owner dashboard."
-        },
-        step2: {
-          title: "Print QR codes",
-          text: "Generate table QR codes instantly so dine-in customers can browse from their phones."
-        },
-        step3: {
-          title: "Receive orders",
-          text: "Get delivery and pickup orders sent directly to your WhatsApp with zero commissions."
-        }
-      },
-      faqs: {
-        title: "Frequently asked questions",
-        q1: "Do I need technical skills to use this?",
-        a1: "Not at all. If you know how to use WhatsApp or Facebook, you can manage your menu. Our dashboard is designed specifically for busy restaurant owners.",
-        q2: "How much commission do you take on orders?",
-        a2: "Zero. You pay a flat yearly fee, and we take absolutely 0% commission on your orders. All revenue goes straight to you.",
-        q3: "Can I use my own domain name?",
-        a3: "Yes, you can use our built-in customized link (e.g., yourname.menu.kepoli.com) or connect your own custom domain.",
-        q4: "How do customers send their orders?",
-        a4: "Customers browse your digital menu, select their items, and a perfectly formatted order message is sent instantly to your restaurant's WhatsApp.",
-        q5: "Can you help me set up my menu?",
-        a5: "Yes! If you don't have time to upload your menu, just send us a PDF or picture of your current menu, and we will set it up for you."
-      },
-      blogPreview: {
-        title: "Resources to grow your restaurant",
-        readMore: "Read article",
-        post1: {
-          category: "Business tips",
-          title: "5 reasons your restaurant should stop paying delivery app commissions",
-          excerpt: "Delivery apps are convenient — but at 25–35% per order, they're quietly eating your profits. Here's how direct ordering changes everything."
-        },
-        post2: {
-          category: "Sales & growth",
-          title: "How a QR menu can increase your restaurant's average basket size",
-          excerpt: "When customers browse a beautiful digital menu with photos and descriptions, they order more. The psychology is simple — here's how to use it."
-        },
-        post3: {
-          category: "Operations",
-          title: "WhatsApp ordering: the easiest way for restaurants to take orders in 2025",
-          excerpt: "No app. No marketplace. No commission. WhatsApp ordering is the simplest, most trusted channel for restaurants in Morocco and beyond."
-        }
-      },
       stats: {
         launchTime: "Launch Time",
         launchTimeValue: "1 day",
@@ -157,22 +93,20 @@ export const messages = {
         phase3Title: "Pro modules",
         phase3Text: "Checkout, analytics, and premium plan expansion."
       },
-      plansTitle: "Simple, transparent pricing",
-      readyEyebrow: "Ready to launch?",
-      readyTitle: "Take control of your orders today.",
-      readyText: "Join the restaurants saving thousands in commission every month.",
-      submitLead: "Launch your menu",
-      talkSupport: "Contact sales",
+      plansTitle: "Plans",
+      readyEyebrow: "Ready to sell your menu?",
+      readyTitle: "Get live in one call and one setup flow.",
+      readyText: "You confirm the lead, provision the tenant, owner activates account, completes wizard, then publishes.",
+      submitLead: "Submit lead",
+      talkSupport: "Talk to support",
       plans: {
         basic: {
           name: "Basic",
-          description: "Perfect for independent restaurants starting their direct ordering journey.",
-          price: "$100",
-          period: "/year",
-          feature1: "Digital QR menu + hosting",
-          feature2: "Zero-commission WhatsApp ordering",
-          feature3: "Unlimited menu items & updates",
-          cta: "Get Started Now"
+          description: "Launch fast with QR menu and WhatsApp handoff flow.",
+          feature1: "Restaurant landing + menu browse flow",
+          feature2: "WhatsApp order handoff",
+          feature3: "Owner menu builder and publish controls",
+          cta: "Get started"
         },
         growth: {
           name: "Growth",
@@ -180,7 +114,7 @@ export const messages = {
           feature1: "Order management dashboard",
           feature2: "Order status workflow",
           feature3: "Kitchen-oriented operations",
-          cta: "Coming Soon"
+          cta: "Join waitlist"
         },
         pro: {
           name: "Pro",
@@ -188,7 +122,7 @@ export const messages = {
           feature1: "Priority feature access",
           feature2: "Advanced integrations",
           feature3: "Enterprise-ready controls",
-          cta: "Coming Soon"
+          cta: "Join waitlist"
         }
       }
     },
@@ -241,16 +175,15 @@ export const messages = {
     },
     contactPage: {
       kicker: "Support",
-      title: "Get in touch",
-      description: "Have a question about setting up your menu? Need help with your account? We're here for you.",
+      title: "Contact support",
+      description: "Need onboarding support, account help, or privacy requests? We usually respond within one business day.",
       whatsapp: "WhatsApp",
-      hours: "Business Hours",
-      hoursValue: "Monday-Friday, 09:00-18:00 (GMT+1)",
+      hours: "Hours",
+      hoursValue: "Monday-Friday, 09:00-18:00",
       fasterSupport: "For faster support, include:",
-      itemTenantSlug: "Your restaurant name/URL",
-      itemAccountEmail: "Your account email",
-      itemIssueSummary: "A brief description of what you need help with",
-      readyCTA: "Ready to launch your online menu?"
+      itemTenantSlug: "Tenant slug",
+      itemAccountEmail: "Account email",
+      itemIssueSummary: "Short issue summary"
     },
     privacyPolicy: {
       kicker: "Legal",
@@ -664,10 +597,9 @@ export const messages = {
       whatsapp: "WhatsApp",
       browseOnly: "Browse only",
       fallbackDescription: "Discover our menu, check reviews, and reserve your next table in a few taps.",
-      kicker: "Restaurant Setup",
+      kicker: "Restaurant landing",
       stepOne: "Step 1",
       stepTwo: "Step 2",
-      stepThree: "Step 3",
       browseTitle: "Browse menu",
       browseText: "Explore categories and dishes before placing an order.",
       reserveTitle: "Reserve table",
@@ -675,38 +607,29 @@ export const messages = {
       trust: "Trust",
       googleReviews: "Google reviews",
       googleReviewsText: "Check ratings and real customer feedback.",
-      quickContact: "Quick Help",
-      whatsappNow: "WhatsApp Us",
-      callNow: "Call Us",
-      contactText: "Have a question? We typically reply within a few hours.",
+      quickContact: "Contact",
+      whatsappNow: "WhatsApp now",
+      callNow: "Call now",
+      contactText: "Get quick support before ordering.",
       categories: "Categories",
       dishes: "Dishes",
       response: "Response",
       responseValue: "Fast confirmation",
-      helpTitle: "Launch your menu — let's get you set up.",
-      helpText: "Fill out the basics about your restaurant below. One of our specialists will activate your workspace and help you build your digital menu.",
+      helpTitle: "Need help before ordering?",
+      helpText: "Share your contact details and we will reach out with availability and recommendations.",
       leadSuccess: "Thank you. We received your request and will contact you soon.",
       leadSuccessCta: "We will contact you shortly",
       directBooking: "Prefer direct booking? Open reservation link",
-      restaurantName: "Restaurant Name",
-      restaurantNamePlaceholder: "Your restaurant name",
-      message: "Additional Information",
-      messagePlaceholder: "Any questions or details about your current setup...",
+      message: "Message",
+      messagePlaceholder: "Any dietary needs, preferred time, or questions...",
       sending: "Sending...",
       sent: "Sent",
-      contactMe: "Get Started Now",
+      contactMe: "Contact me",
       nameError: "Name must be at least 2 characters.",
       contactRequired: "Provide phone or email.",
       invalidEmail: "Invalid email address.",
-      leadNoteIntro: "Incoming Request from Restaurant",
-      moreInfoMessage: "Hi, I'd like to get my restaurant menu set up.",
-      whatNext: "What happens next?",
-      nextStep1: "1. We review your request",
-      nextStep1Text: "We make sure our platform is a good fit for your restaurant style.",
-      nextStep2: "2. Brief confirmation call",
-      nextStep2Text: "We reach out to answer any questions and verify your details.",
-      nextStep3: "3. Account activation",
-      nextStep3Text: "We send you the keys to your dashboard so you can publish your menu immediately."
+      leadNoteIntro: "Customer lead from restaurant landing",
+      moreInfoMessage: "Hi {tenant}, I'd like more information."
     },
     categoryCard: {
       openCategory: "Open category",

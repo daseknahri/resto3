@@ -2,8 +2,6 @@
 .env
 .env.*
 *.env
-!.env.example
-!**/.env.example
 
 # Python
 __pycache__/
@@ -14,7 +12,6 @@ __pycache__/
 *.coverage
 *.pytest_cache/
 .venv/
-.tmp/
 
 # Node
 node_modules/
@@ -30,8 +27,6 @@ Thumbs.db
 
 # Logs
 *.log
-tmp_*
-*_cookie.txt
 
 # Django/Media placeholders
 media/
@@ -43,5 +38,4 @@ coverage.xml
 
 # Docker
 *.pid
-infra/postgres-data/
 
