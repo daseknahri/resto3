@@ -2,8 +2,6 @@ import { createApp } from "vue";
 import { createPinia } from "pinia";
 import App from "./App.vue";
 import router from "./router";
-import { useLocaleStore } from "./stores/locale";
-import { initSentry } from "./lib/sentry";
 import "./styles/tailwind.css";
 
 const normalizeDevHost = () => {
@@ -23,10 +21,7 @@ const normalizeDevHost = () => {
 
 normalizeDevHost();
 
-const pinia = createPinia();
 const app = createApp(App);
-app.use(pinia);
+app.use(createPinia());
 app.use(router);
-useLocaleStore(pinia).bootstrap();
-initSentry(app);
 app.mount("#app");

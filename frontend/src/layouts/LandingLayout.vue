@@ -18,14 +18,15 @@
         </RouterLink>
 
         <nav class="hidden items-center gap-4 lg:flex">
-          <RouterLink class="ui-top-link" to="/">{{ t("common.landing") }}</RouterLink>
-          <RouterLink class="ui-top-link" to="/menu">{{ t("common.liveDemo") }}</RouterLink>
+          <RouterLink class="ui-top-link" to="/">{{ t("common.home") }}</RouterLink>
+          <a class="ui-top-link" href="https://nolasco.menu.kepoli.com" target="_blank" rel="noopener noreferrer">{{ t("common.liveDemo") }}</a>
           <RouterLink class="ui-top-link" to="/get-started">{{ t("common.getStarted") }}</RouterLink>
+          <RouterLink class="ui-top-link" to="/blog">{{ t("landingLayout.blog") }}</RouterLink>
           <RouterLink class="ui-top-link" to="/contact">{{ t("common.contact") }}</RouterLink>
         </nav>
 
         <div class="flex items-center gap-2">
-          <LanguageSwitcher />
+          <LanguageSwitcher dropdown />
           <RouterLink v-if="session.isPlatformAdmin" to="/admin-console" class="ui-btn-outline ui-touch-target hidden text-sm md:inline-flex">{{ t("common.admin") }}</RouterLink>
           <RouterLink v-if="session.canEditTenantMenu" to="/owner" class="ui-btn-outline ui-touch-target hidden text-sm md:inline-flex">{{ t("common.workspace") }}</RouterLink>
           <RouterLink v-if="!session.isAuthenticated" to="/signin" class="ui-btn-primary ui-touch-target text-sm">{{ t("common.signIn") }}</RouterLink>
@@ -33,10 +34,12 @@
         </div>
       </div>
       <div class="ui-divider"></div>
-      <div class="mx-auto flex w-full max-w-6xl items-center gap-2 overflow-x-auto px-4 py-2 text-xs lg:hidden ui-safe-bottom">
-        <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/">{{ t("common.landing") }}</RouterLink>
-        <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/menu">{{ t("common.demo") }}</RouterLink>
+      <!-- Mobile nav -->
+      <div class="mx-auto flex w-full max-w-6xl items-center gap-2 overflow-x-auto px-4 py-2 text-xs lg:hidden">
+        <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/">{{ t("common.home") }}</RouterLink>
+        <a class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" href="https://nolasco.menu.kepoli.com" target="_blank" rel="noopener noreferrer">{{ t("common.demo") }}</a>
         <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/get-started">{{ t("common.getStarted") }}</RouterLink>
+        <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/blog">{{ t("landingLayout.blog") }}</RouterLink>
         <RouterLink class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/contact">{{ t("common.contact") }}</RouterLink>
         <RouterLink v-if="session.isPlatformAdmin" class="ui-pill-nav whitespace-nowrap px-3 py-1 text-xs" to="/admin-console">{{ t("common.admin") }}</RouterLink>
       </div>
@@ -46,25 +49,30 @@
       <RouterView />
     </main>
 
-    <footer class="ui-footer">
-      <div class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3">
-        <p>&copy; {{ year }} {{ t("landingLayout.footerTitle") }}</p>
-        <div class="flex items-center gap-4">
+    <footer class="ui-footer mt-8">
+      <div class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1">
+          <p class="font-semibold text-slate-200">{{ t("landingLayout.footerTitle") }}</p>
+          <p class="text-slate-500">{{ t("landingLayout.footerDescription") }}</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <RouterLink class="ui-top-link" to="/blog">{{ t("landingLayout.blog") }}</RouterLink>
           <RouterLink class="ui-top-link" to="/privacy">{{ t("common.privacy") }}</RouterLink>
           <RouterLink class="ui-top-link" to="/terms">{{ t("common.terms") }}</RouterLink>
           <RouterLink class="ui-top-link" to="/contact">{{ t("common.contact") }}</RouterLink>
         </div>
+        <p class="w-full text-slate-600 text-xs sm:w-auto">&copy; {{ year }} {{ t("landingLayout.footerTitle") }}</p>
       </div>
     </footer>
   </div>
 </template>
 
 <script setup>
-import { computed } from "vue";
-import { useRouter } from "vue-router";
-import LanguageSwitcher from "../components/LanguageSwitcher.vue";
-import { useI18n } from "../composables/useI18n";
-import { useSessionStore } from "../stores/session";
+import { computed } from 'vue';
+import { useRouter } from 'vue-router';
+import { useSessionStore } from '../stores/session';
+import LanguageSwitcher from '../components/LanguageSwitcher.vue';
+import { useI18n } from '../composables/useI18n';
 
 const router = useRouter();
 const session = useSessionStore();
@@ -72,11 +80,11 @@ const { t } = useI18n();
 const year = new Date().getFullYear();
 
 const logoStyle = computed(() => ({
-  background: "linear-gradient(135deg, var(--color-primary), var(--color-secondary))",
+  background: 'linear-gradient(135deg, var(--color-primary), var(--color-secondary))',
 }));
 
 const signOut = async () => {
   await session.signOut();
-  router.push({ name: "home" });
+  router.push({ name: 'home' });
 };
 </script>
